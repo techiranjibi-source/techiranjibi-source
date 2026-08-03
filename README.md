@@ -30,7 +30,7 @@ Hi 👋, I'm Chiranjibi
 
 <img src="https://skillicons.dev/icons?i=python"/>
 
-<img src="https://skillicons.dev/icons?i=java"/>
+<img src="https://skillicons.dev/icons?i=aws"/>
 
 <img src="https://skillicons.dev/icons?i=mysql"/>
 
@@ -48,14 +48,14 @@ Hi 👋, I'm Chiranjibi
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-YOUR_USERNAME
+![](https://github-readme-stats.vercel.app/api?username=techiranjibi-source&show_icons=true&theme=tokyonight)
+techiranjibi-source
 
 
-![](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-![](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)
-![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&margin-w=10)
+![](https://streak-stats.demolab.com?user=techiranjibi-source&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=techiranjibi-source&layout=compact&theme=tokyonight)
+![](https://github-readme-activity-graph.vercel.app/graph?username=techiranjibi-source&theme=tokyo-night)
+![](https://github-profile-trophy.vercel.app/?username=techiranjibi-source&theme=algolia&margin-w=10)
 
 
 ## 🚀 Featured Projects
@@ -74,13 +74,13 @@ Python + MySQL CRUD application.
 
 ## 📫 Connect with Me
 
-LinkedIn
+LinkedIn : chiranjibi-pradhan-cp676/
 
-Email
+Email : te.chiranjibi@gmail.com
 
-Portfolio
+Portfolio :
 
-Instagram
+Instagram :
 
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
+![](https://komarev.com/ghpvc/?username=chiranjibi-pradhan-cp676/&color=blue)
